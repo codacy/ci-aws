@@ -1,4 +1,4 @@
-FROM codacy/ci-base:3.0.1
+FROM codacy/ci-base:3.0.5
 
 LABEL maintainer="Codacy <team@codacy.com>"
 
